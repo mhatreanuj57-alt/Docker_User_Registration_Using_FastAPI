@@ -1,0 +1,8 @@
+{
+  "topic": "Listing",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Read the collection after adding two distinct users",
+  "expect": "Both test identities are represented",
+  "variant": "Interruption",
+  "verify": "Simulate an interrupted operation in the fixture. Ensure partial results are recognizable and a fresh run can recover."
+}
