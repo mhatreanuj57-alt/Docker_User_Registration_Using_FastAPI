@@ -1,0 +1,8 @@
+{
+  "topic": "Validation",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Submit an incomplete registration",
+  "expect": "Validation describes the missing input",
+  "variant": "Repeat run",
+  "verify": "Repeat without cleaning the workspace. Inspect the resulting state for duplicated operations or stale artifacts."
+}
