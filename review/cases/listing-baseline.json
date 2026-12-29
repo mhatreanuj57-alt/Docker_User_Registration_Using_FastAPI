@@ -1,0 +1,8 @@
+{
+  "topic": "Listing",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Read the collection after adding two distinct users",
+  "expect": "Both test identities are represented",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
