@@ -1,0 +1,8 @@
+{
+  "topic": "Lookup",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Request the second fixture by its ID",
+  "expect": "Only the selected record is returned",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
