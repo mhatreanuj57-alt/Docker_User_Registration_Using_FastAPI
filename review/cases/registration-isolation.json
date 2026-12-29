@@ -1,0 +1,8 @@
+{
+  "topic": "Registration",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Register a valid sample user",
+  "expect": "One new user is stored",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
