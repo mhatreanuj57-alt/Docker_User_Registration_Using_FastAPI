@@ -1,0 +1,8 @@
+{
+  "topic": "Missing record",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Request a deliberately unused test ID",
+  "expect": "The API distinguishes absence from success",
+  "variant": "Interruption",
+  "verify": "Simulate an interrupted operation in the fixture. Ensure partial results are recognizable and a fresh run can recover."
+}
