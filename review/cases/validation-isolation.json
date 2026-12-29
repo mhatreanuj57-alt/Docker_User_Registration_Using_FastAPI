@@ -1,0 +1,8 @@
+{
+  "topic": "Validation",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Submit an incomplete registration",
+  "expect": "Validation describes the missing input",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
