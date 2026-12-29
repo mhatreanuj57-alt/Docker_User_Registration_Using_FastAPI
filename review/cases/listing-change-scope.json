@@ -1,0 +1,8 @@
+{
+  "topic": "Listing",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Read the collection after adding two distinct users",
+  "expect": "Both test identities are represented",
+  "variant": "Change scope",
+  "verify": "Snapshot the fixture before and after. Confirm only the intended files or records changed."
+}
