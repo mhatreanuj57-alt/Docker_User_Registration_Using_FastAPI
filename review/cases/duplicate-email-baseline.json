@@ -1,0 +1,8 @@
+{
+  "topic": "Duplicate email",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Try the same sample email twice",
+  "expect": "The duplicate does not create a second identity",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
