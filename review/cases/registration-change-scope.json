@@ -1,0 +1,8 @@
+{
+  "topic": "Registration",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Register a valid sample user",
+  "expect": "One new user is stored",
+  "variant": "Change scope",
+  "verify": "Snapshot the fixture before and after. Confirm only the intended files or records changed."
+}
