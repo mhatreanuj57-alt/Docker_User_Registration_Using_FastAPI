@@ -1,0 +1,8 @@
+{
+  "topic": "Validation",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Submit an incomplete registration",
+  "expect": "Validation describes the missing input",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
