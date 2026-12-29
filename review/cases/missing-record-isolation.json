@@ -1,0 +1,8 @@
+{
+  "topic": "Missing record",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Request a deliberately unused test ID",
+  "expect": "The API distinguishes absence from success",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
