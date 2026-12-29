@@ -1,0 +1,8 @@
+{
+  "topic": "Lookup",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Request the second fixture by its ID",
+  "expect": "Only the selected record is returned",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
