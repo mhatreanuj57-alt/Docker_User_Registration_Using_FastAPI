@@ -1,0 +1,8 @@
+{
+  "topic": "Registration",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Register a valid sample user",
+  "expect": "One new user is stored",
+  "variant": "Interruption",
+  "verify": "Simulate an interrupted operation in the fixture. Ensure partial results are recognizable and a fresh run can recover."
+}
