@@ -1,0 +1,8 @@
+{
+  "topic": "Duplicate email",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Try the same sample email twice",
+  "expect": "The duplicate does not create a second identity",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
