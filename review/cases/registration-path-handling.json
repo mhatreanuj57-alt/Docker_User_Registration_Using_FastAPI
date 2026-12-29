@@ -1,0 +1,8 @@
+{
+  "topic": "Registration",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Register a valid sample user",
+  "expect": "One new user is stored",
+  "variant": "Path handling",
+  "verify": "Repeat from a directory named QA Samples 02. Confirm paths remain intact and results match the baseline."
+}
