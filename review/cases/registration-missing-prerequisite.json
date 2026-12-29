@@ -1,0 +1,8 @@
+{
+  "topic": "Registration",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Register a valid sample user",
+  "expect": "One new user is stored",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
