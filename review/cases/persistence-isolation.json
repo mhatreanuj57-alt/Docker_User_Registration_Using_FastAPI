@@ -1,0 +1,8 @@
+{
+  "topic": "Persistence",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Reopen a session against the same test database",
+  "expect": "Previously committed users remain available",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
