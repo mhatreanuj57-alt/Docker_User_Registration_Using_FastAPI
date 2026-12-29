@@ -1,0 +1,8 @@
+{
+  "topic": "Validation",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Submit an incomplete registration",
+  "expect": "Validation describes the missing input",
+  "variant": "Interruption",
+  "verify": "Simulate an interrupted operation in the fixture. Ensure partial results are recognizable and a fresh run can recover."
+}
