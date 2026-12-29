@@ -1,0 +1,8 @@
+{
+  "topic": "Persistence",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Reopen a session against the same test database",
+  "expect": "Previously committed users remain available",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
