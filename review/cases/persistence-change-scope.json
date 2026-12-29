@@ -1,0 +1,8 @@
+{
+  "topic": "Persistence",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Reopen a session against the same test database",
+  "expect": "Previously committed users remain available",
+  "variant": "Change scope",
+  "verify": "Snapshot the fixture before and after. Confirm only the intended files or records changed."
+}
