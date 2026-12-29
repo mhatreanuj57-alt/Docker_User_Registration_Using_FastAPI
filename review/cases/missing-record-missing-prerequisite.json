@@ -1,0 +1,8 @@
+{
+  "topic": "Missing record",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Request a deliberately unused test ID",
+  "expect": "The API distinguishes absence from success",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
