@@ -1,0 +1,8 @@
+{
+  "topic": "Persistence",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Reopen a session against the same test database",
+  "expect": "Previously committed users remain available",
+  "variant": "Interruption",
+  "verify": "Simulate an interrupted operation in the fixture. Ensure partial results are recognizable and a fresh run can recover."
+}
