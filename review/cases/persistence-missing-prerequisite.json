@@ -1,0 +1,8 @@
+{
+  "topic": "Persistence",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Reopen a session against the same test database",
+  "expect": "Previously committed users remain available",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
