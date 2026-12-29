@@ -1,0 +1,8 @@
+{
+  "topic": "Lookup",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Request the second fixture by its ID",
+  "expect": "Only the selected record is returned",
+  "variant": "Change scope",
+  "verify": "Snapshot the fixture before and after. Confirm only the intended files or records changed."
+}
