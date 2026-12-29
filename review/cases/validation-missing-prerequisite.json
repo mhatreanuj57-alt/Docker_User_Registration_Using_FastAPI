@@ -1,0 +1,8 @@
+{
+  "topic": "Validation",
+  "setup": "Isolated FastAPI test client and temporary database with synthetic users",
+  "exercise": "Submit an incomplete registration",
+  "expect": "Validation describes the missing input",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
