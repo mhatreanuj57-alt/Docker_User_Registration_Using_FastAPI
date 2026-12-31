@@ -23,3 +23,9 @@ Expect 422 because trimming leaves fewer than two characters.
 Try six digits surrounded by spaces and then seven digits with the same surrounding whitespace.
 
 The shorter phone should fail validation. The accepted record should expose the trimmed value.
+
+## Validate pagination bounds
+
+Call GET /users with skip=-1, limit=0 and limit=101 in separate requests.
+
+Each invalid parameter should produce 422. Verify limit=100 is accepted.
