@@ -11,3 +11,9 @@ Expect 201 and a numeric ID. Keep the ID for later checks. The response should e
 Repeat the local registration with a different case for the same email.
 
 Expect 409. Confirm the user list contains one record for that address.
+
+## Check whitespace-only names
+
+Send a fresh registration with three spaces as full_name and otherwise valid fields.
+
+Expect 422 because trimming leaves fewer than two characters.
