@@ -17,3 +17,9 @@ Expect 409. Confirm the user list contains one record for that address.
 Send a fresh registration with three spaces as full_name and otherwise valid fields.
 
 Expect 422 because trimming leaves fewer than two characters.
+
+## Check phone length after trimming
+
+Try six digits surrounded by spaces and then seven digits with the same surrounding whitespace.
+
+The shorter phone should fail validation. The accepted record should expose the trimmed value.
