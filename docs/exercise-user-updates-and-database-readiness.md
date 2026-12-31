@@ -11,3 +11,9 @@ The root identifies the service. Health also queries the database and should rep
 Start a separate local test stack with a deliberately unavailable database address and request /health.
 
 Expect 503. Capture the status and generic message without logging connection strings.
+
+## Reject an empty edit
+
+Send an empty JSON object to PUT /users/{user_id} for an existing test record.
+
+Expect 422. Read the record again to confirm no fields changed.
